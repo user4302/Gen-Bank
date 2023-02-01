@@ -13,6 +13,9 @@ const Clients = () => (
             src={client.logo}
             alt="client"
             className="sm:w-[192px] w-[100px] object-contain"
+            // className="sm:w-[192px] w-[100px] object-contain m-2 p-10 text-white rounded-xl transition-all duration-500 bg-gradient-to-t to-white via-black from-sky-400 bg-size-200 hover:bg-right-bottom cursor-pointer "
+            // className="sm:w-[192px] w-[100px] object-contain transition ease-in-out hover:bg-white rounded-[10px] duration-900"
+            // className="bg-gradient-to-r from-green-400 to-blue-500 hover:from-pink-500 hover:to-yellow-500 ..."
           />
         </div>
       ))}
